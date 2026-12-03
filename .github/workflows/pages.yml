@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: 20
       - name: Installer les dépendances
-        run: npm install
+        run: npm install --legacy-peer-deps
       - name: Construire le site statique
         run: npm run build
       - name: Envoyer l'artefact GitHub Pages
